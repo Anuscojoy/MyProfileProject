@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile</title>
+</head>
+<body>
+  <h1>My Profile & Physical Attributes</h1>
+  <div id="profile"></div>
+
+  <!-- Internal JavaScript -->
+  <script>
+    // lowercase variable (string)
+    let name = "Adedayo Anuoluwapo";
+
+    // snake_case variable (string)
+    let date_of_birth = "January 1, 2000";
+
+    // camelCase variable (number)
+    let ageYears = 25;
+
+    // lowercase variable (boolean)
+    let student = true;
+
+    // snake_case variable (number)
+    let height_cm = 175;
+
+    // camelCase variable (number)
+    let weightKg = 70;
+
+    // array
+    let hobbies_list = ["reading", "web development", "listening to sermons"];
+
+    // object
+    let physical_attributes = {
+      eyeColor: "brown",
+      hair_color: "black",
+      skinTone: "dark"
+    };
+
+    // display in webpage
+    document.getElementById("profile").innerHTML = `
+      <p><b>Name:</b> ${name}</p>
+      <p><b>Date of Birth:</b> ${date_of_birth}</p>
+      <p><b>Age:</b> ${ageYears} years</p>
+      <p><b>Student:</b> ${student}</p>
+      <p><b>Height:</b> ${height_cm} cm</p>
+      <p><b>Weight:</b> ${weightKg} kg</p>
+      <p><b>Hobbies:</b> ${hobbies_list.join(", ")}</p>
+      <p><b>Physical Attributes:</b> Eye Color: ${physical_attributes.eyeColor}, 
+        Hair: ${physical_attributes.hair_color}, 
+        Skin Tone: ${physical_attributes.skinTone}</p>
+    `;
+  </script>
+
+  <!-- External JavaScript -->
+  <script src="profile.js"></script>
+</body>
+</html>
